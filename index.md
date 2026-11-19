@@ -43,6 +43,7 @@ This page contains some of my favorite links related to go. Huge thank you to [X
 ### Beyond DDK
 
 - Book: [The Direction of Play by Kajiwara Takeo](https://senseis.xmp.net/?TheDirectionOfPlay)
+- Book: [Cosmic Go by Takemiya Masaki](https://www.amazon.com/dp/3940563935)
 - Book: [Tesuji by James Davies](https://www.biblio.com/9784906574124) - *If you have a grasp of the rules, any of these examples will blow your mind*
 - Book: [Fuseki Revolution: How AI Has Changed Go](https://www.biblio.com/book/fuseki-revolution-how-ai-has-changed/d/1679236563) - *Pleased to say this book moves along at a healthy pace and only briefly touches on "the old way" of any particular topic*
 - Book: [Mastering Corner Shapes](https://www.biblio.com/booksearch/keyisbn/9798895876336)
