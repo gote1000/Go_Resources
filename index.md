@@ -70,8 +70,8 @@ This page contains some of my favorite links related to go. Huge thank you to [X
 2. ENTRY LEVEL: I find single-convex, ceramic stones on a fabric board to be an incredible value. The stones have weight, the board does not take up much storage space, and the entire set can be had for under $50 USD.
     - I am a huge fan of the SongYun company of products. You can order [direct](https://sywq.cn/) or [from Amazon](https://www.amazon.com/Songyun-Reversible-Portable-Foldable-Artificial/dp/B08H8C1R6L).
     - If you want to splurge, I think [the 9x9-reversible-7x7 wooden board from Baduk Club](https://store.baduk.club/products/hardwood-9x9) pairs nicely with a cloth 19x19-reversible-13x13 board. Everything remains portable and you have every standard board size.
-3. MID-RANGE: For me, I would stay away from a board that is bamboo. A bamboo board takes up just as much space as a real board, but feels hollow to play on. Moreover, I would much rather plan on ceramic single-convex stones than plastic double-convex stones. Skip anything in the middle and, if are going to buy something else, save up for something nicer.
-4. PINNACLE:
+3. MID-RANGE: For me, I would stay away from a board that is bamboo. A bamboo board takes up just as much space as a real board, but feels hollow to play on. Moreover, I would much rather play on ceramic single-convex stones than plastic double-convex stones. Skip anything in the middle and, if are going to buy something else, save up for something nicer.
+4. GREAT STUFF:
     - New boards: [ColoradoWoodWorker on Etsy](https://www.etsy.com/shop/ColoradoWoodWorker?section_id=39050761) has a good reputation
     - Used stones and boards: [DangerMonkey on Baduk Club](https://store.baduk.club/collections/vintage-gear) does not have consistent inventory, but it's all lovingly refurbished
   
@@ -95,7 +95,7 @@ Specialty:
 
 ### Words
 
-- **Magazine: [Go World Magazine back issues 1977-2012](https://kiseidodigital.gumroad.com/l/gwa) - *If you have a budget for written go material, this is the best bang for your buck as a DDK looking for immersion***
+- Magazine: [Go World Magazine back issues 1977-2012](https://kiseidodigital.gumroad.com/l/gwa)
 - Social: [Gote on Mastodon](https://social.seattle.wa.us/home) - *It's me*
 - Book: [The Treasure Chest Enigma by Noriyuki Nakayama](https://senseis.xmp.net/?TheTreasureChestEnigma) - *A small, but wonderful collection of essays. Feels like "behind the scenes" from pro players.*
 - Book: [Go Nation: Chinese Masculinities and the Game of Weiqi in China](https://www.biblio.com/9780520276321)
