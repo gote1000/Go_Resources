@@ -101,6 +101,14 @@ Specialty:
 - Book: [Go Nation: Chinese Masculinities and the Game of Weiqi in China](https://www.biblio.com/9780520276321)
 - Magazine: [Finding Seki 2024-](https://www.etsy.com/shop/FindingSeki)
 
+### Apparel / gifts 
+
+- [Detroit Go Club](https://thomasdevoy.wtf/gomerch)
+- [Baduk Club Store](https://store.baduk.club/collections/apparel-and-gifts)
+- From Japan: [Kosumi](https://kosumi-go.com/en/collections)
+- From France: [Camille Leveque](https://camille-leveque.com/shop/)
+- From The Netherlands: [Murugandi](https://www.etsy.com/shop/Murugandi)
+
 ### Modern figures
 
 - Akita Noek: Cofounded [Online-go.com](https://online-go.com/)
